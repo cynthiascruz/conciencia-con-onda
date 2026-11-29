@@ -163,6 +163,16 @@ const PlaceModal = ({ lugar, onClose, reseñasData = [], onNuevaReseña }) => {
             <div className="mb-6">
               <h3 className="font-bold text-base text-[#171717] mb-2">Sobre este lugar</h3>
               <p className="text-slate-600 text-sm leading-relaxed">{descripcion}</p>
+              {lugar.demo && (
+                <div className="mt-4 rounded-xl bg-slate-50 p-4 text-xs text-slate-600 leading-relaxed">
+                  <p>{lugar.notaAccesibilidad}</p>
+                  <p className="mt-2 font-semibold">Fuentes oficiales · Consultado el {lugar.fechaConsulta}</p>
+                  <div className="mt-2 flex flex-wrap gap-x-4 gap-y-2">
+                    {lugar.fuentes.map(f => <a key={f.url} href={f.url} target="_blank" rel="noopener noreferrer" className="text-[#1c16cd] underline">{f.nombre}</a>)}
+                  </div>
+                  <p className="mt-2">Fotografía: {lugar.creditoFoto}. Horarios sujetos a cambios. Información documental; sin certificación de accesibilidad.</p>
+                </div>
+              )}
             </div>
 
             {/* Accesibilidad */}

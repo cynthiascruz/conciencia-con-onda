@@ -2,10 +2,10 @@ import { useState } from "react"
 import { useNavigate } from "react-router-dom"
 
 const quickTags = [
-  { label: "Restaurantes", color: "bg-[#ff8c2a] hover:bg-[#e07820]" },
-  { label: "Museos",       color: "bg-[#7b1fa2] hover:bg-[#6a1b91]" },
-  { label: "Parques",      color: "bg-[#13da28] hover:bg-[#10c223]"  },
-  { label: "Cafeterías",   color: "bg-[#d32f2f] hover:bg-[#b71c1c]"  },
+  { label: "MARCO", color: "bg-[#ff8c2a] hover:bg-[#e07820]" },
+  { label: "Museo", color: "bg-[#7b1fa2] hover:bg-[#6a1b91]" },
+  { label: "Parque", color: "bg-[#13da28] hover:bg-[#10c223]" },
+  { label: "Horno 3", color: "bg-[#d32f2f] hover:bg-[#b71c1c]" },
 ]
 
 const Hero = () => {
@@ -51,7 +51,7 @@ const Hero = () => {
 
         {/* Texto secundario */}
         <p className="text-white/90 text-lg max-w-xl mb-10 leading-relaxed font-medium">
-          Más de <span className="text-[#ff8c2a] font-bold">50 lugares verificados</span> por la comunidad.
+          Explora <span className="text-[#ff8c2a] font-bold">6 lugares reales</span> de Monterrey.
           <br /> 
           Para que nadie se quede fuera.
         </p>

@@ -61,7 +61,9 @@ const Lugares = () => {
   // Lógica de filtrado
   const lugaresFiltrados = lugares.filter(lugar => {
 
-    if (query && !lugar.nombre.toLowerCase().includes(query.toLowerCase()))
+    const normalizar = texto => texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    const textoLugar = [lugar.nombre, lugar.categoria, lugar.direccion, ...lugar.accesibilidad].join(' ')
+    if (query && !normalizar(textoLugar).includes(normalizar(query)))
       return false
 
     if (filtros.categoria && lugar.categoria !== filtros.categoria)
@@ -101,7 +103,7 @@ const Lugares = () => {
           Explora lugares <span className="text-[#faea1f]">accesibles</span>
         </h1>
         <p className="text-white/80 text-lg mb-10">
-          Encuentra espacios verificados y adaptados para todos en Nuevo León
+          Descubre recintos reales de Nuevo León y consulta sus servicios
         </p>
         <div className="max-w-2xl mx-auto flex items-center bg-white/90 rounded-2xl overflow-hidden shadow-2xl border-[2px] border-white/90 focus-within:border-[#faea1f] transition-all duration-300">
           <div className="flex items-center flex-1 px-5 gap-4">

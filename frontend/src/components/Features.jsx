@@ -2,8 +2,8 @@ const features = [
   {
     icon: <span className="material-symbols-rounded">accessible</span>,
     color: "bg-[#1c16cd]/90",
-    title: "Accesibilidad Verificada",
-    desc: "Cada lugar es evaluado con criterios estrictos — rampas, elevadores, baños adaptados y más.",
+    title: "Accesibilidad Documentada",
+    desc: "Consulta los servicios publicados por cada recinto y confirma los apoyos que necesitas antes de visitarlo.",
   },
   {
     icon: <span className="material-symbols-rounded">place</span>,
@@ -15,20 +15,20 @@ const features = [
     icon: <span className="material-symbols-rounded">star</span>,
     color: "bg-[#faea1f]/80",
     textDark: true,
-    title: "Reseñas Reales",
-    desc: "Opiniones reales de la comunidad, moderadas con IA para garantizar contenido confiable y respetuoso.",
+    title: "Conoce cada lugar",
+    desc: "Explora fotografías, descripciones y horarios de recintos reales de Monterrey.",
   },
   {
     icon: <span className="material-symbols-rounded">group</span>,
     color: "bg-[#13da28]",
-    title: "Comunidad Activa",
-    desc: "Únete a miles de personas que comparten experiencias y mejoran la ciudad juntos.",
+    title: "Diseñado para todos",
+    desc: "Un proyecto estudiantil que busca facilitar el acceso a la información y una ciudad más inclusiva.",
   },
   {
     icon: <span className="material-symbols-rounded">verified</span>,
     color: "bg-[#7b1fa2]",
     title: "Información Confiable",
-    desc: "Datos actualizados y verificados por nuestro equipo y la comunidad.",
+    desc: "Cada ficha incluye enlaces a los sitios oficiales y la fecha de consulta.",
   },
   {
     icon: <span className="material-symbols-rounded">favorite</span>,

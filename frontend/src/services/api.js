@@ -1,4 +1,5 @@
 // frontend/src/services/api.js
+import { DEMO_MODE, consultarDemo } from '../data/catalogoReal'
 const BASE_URL = import.meta.env.VITE_API_URL
 
 /*
@@ -9,6 +10,7 @@ const BASE_URL = import.meta.env.VITE_API_URL
   - Lanza un error con el mensaje del servidor si el status no es ok
  */
 export const api = async (endpoint, options = {}) => {
+  if (DEMO_MODE) return consultarDemo(endpoint, options)
   const config = {
     credentials: 'include',
     headers: {

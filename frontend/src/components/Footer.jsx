@@ -65,7 +65,7 @@ const Footer = () => {
 
             <p className="text-white/70 text-sm leading-relaxed mb-6">
               Plataforma de accesibilidad urbana creada por estudiantes.
-              Descubre lugares 100% accesibles en Nuevo León.
+              Descubre lugares reales y consulta información de accesibilidad en Nuevo León.
             </p>
 
             {/* Redes sociales */}

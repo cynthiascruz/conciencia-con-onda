@@ -57,6 +57,7 @@ const PlaceCard = ({ lugar, onClick }) => {
 
         {/* Tags de accesibilidad */}
         <div className="flex flex-wrap gap-2 mb-4">
+          {lugar.demo && accesibilidad.length === 0 && <span className="text-xs text-slate-500">Consulta accesibilidad con el recinto</span>}
           {tagsVisibles.map(tag => (
             <span
               key={tag}

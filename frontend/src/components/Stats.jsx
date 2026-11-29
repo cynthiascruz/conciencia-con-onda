@@ -1,7 +1,7 @@
 const stats = [
-  { number: "150+",  label: "Lugares Verificados", color: "text-[#faea1f]/90" },
-  { number: "10K+",  label: "Usuarios Activos",    color: "text-[#ff8c2a]/90" },
-  { number: "500+",  label: "Reseñas Publicadas",  color: "text-[#13da28]/90" },
+  { number: "6",  label: "Lugares reales", color: "text-[#faea1f]/90" },
+  { number: "2",  label: "Categorías",    color: "text-[#ff8c2a]/90" },
+  { number: "NL",  label: "Nuevo León",  color: "text-[#13da28]/90" },
   { number: "100%",  label: "Gratuito",            color: "text-[#faea1f]/90" },
 ]
 
@@ -13,7 +13,7 @@ const Stats = () => {
         {/* Header */}
         <div className="text-center mb-14">
           <h2 className="font-extrabold text-[clamp(2rem,5vw,3.0rem)] text-white mb-3">
-            Nuestro <span className="text-[#faea1f]">impacto</span>
+            Explora <span className="text-[#faea1f]">Monterrey</span>
           </h2>
           <p className="text-white/80 text-base max-w-lg mx-auto">
             Juntos estamos construyendo una ciudad más accesible e inclusiva para todos.

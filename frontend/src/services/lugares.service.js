@@ -30,7 +30,12 @@ export const adaptarLugar = (lugar) => ({
   horarioResumido: lugar.horario      ?? '—',
   sitioWeb:        lugar.url_sitioweb ?? null,
   accesibilidad:   (lugar.caracteristicas_accesibilidad ?? []).map(cap),
-  verificado:      true,                          // el endpoint público solo devuelve Aprobados
+  verificado:      lugar.verificado ?? true,
+  demo:            lugar.demo,
+  fuentes:         lugar.fuentes,
+  notaAccesibilidad: lugar.notaAccesibilidad,
+  fechaConsulta:   lugar.fechaConsulta,
+  creditoFoto:     lugar.creditoFoto,
   reseñasCount:    { positivas: 0, negativas: 0 }, // se poblan al abrir el modal
   estado:          lugar.estado,
 })

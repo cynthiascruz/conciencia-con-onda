@@ -232,7 +232,7 @@ const Auth = ({ mode: initialMode = "login" }) => {
 
           <p className="text-white text-sm mb-8 max-w-xl leading-relaxed">
             {isLogin
-              ? "Explora y califica lugares accesibles verificados por la comunidad de Nuevo León"
+              ? "Explora lugares reales de Nuevo León. El inicio de sesión es una vista de demostración."
               : "Sé parte del movimiento que está haciendo de Nuevo León un estado más accesible para todos"
             }
           </p>
@@ -240,13 +240,13 @@ const Auth = ({ mode: initialMode = "login" }) => {
           {/* Stats */}
           <div className="flex items-center gap-6">
             <div>
-              <p className="font-black text-2xl text-[#faea1f]">+500</p>
-              <p className="text-xs text-white font-medium">usuarios activos</p>
+              <p className="font-black text-2xl text-[#faea1f]">NL</p>
+              <p className="text-xs text-white font-medium">Nuevo León</p>
             </div>
             <div className="w-px h-10 bg-slate-300" />
             <div>
-              <p className="font-black text-2xl text-[#faea1f]">+120</p>
-              <p className="text-xs text-white font-medium">lugares verificados</p>
+              <p className="font-black text-2xl text-[#faea1f]">6</p>
+              <p className="text-xs text-white font-medium">lugares reales</p>
             </div>
             <div className="w-px h-10 bg-slate-300" />
             <div>
