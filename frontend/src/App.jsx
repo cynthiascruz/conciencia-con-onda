@@ -8,14 +8,10 @@ import Auth from './pages/Auth'
 import Admin from './pages/Admin'
 import Perfil from './pages/Perfil'
 import PrivateRoute from './components/PrivateRoute'
-import { DEMO_MODE } from './data/catalogoReal'
-
-const DemoNotice = () => DEMO_MODE && <div className="bg-[#faea1f] text-[#171717] px-4 py-2 text-center text-xs font-medium">Demo de portafolio · Lugares reales con fuentes oficiales · Sin cuentas ni reseñas activas</div>
 
 const Layout = () => (
   <>
     <Navbar />
-    <DemoNotice />
     <Outlet />
     <Footer />
   </>
@@ -24,7 +20,6 @@ const Layout = () => (
 const LayoutSinFooter = () => (
   <>
     <Navbar />
-    <DemoNotice />
     <Outlet />
   </>
 )
